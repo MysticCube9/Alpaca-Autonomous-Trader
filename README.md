@@ -1,4 +1,4 @@
-# AlpacaIntegrationTrader
+# Alpaca-Autonomous-Trader
 
 A Python trading bot that connects to the [Alpaca](https://alpaca.markets/) API. It downloads daily stock data, trains a model for each stock to predict that day's closing price, places market orders at the open, and closes all positions before the market closes. It runs on a **paper-trading** account.
 
