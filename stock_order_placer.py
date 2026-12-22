@@ -121,7 +121,7 @@ def train_models():
         # --- Load and preprocess ---
         try:
             df = pd.read_csv(path)
-            from stock_RandomForest import preprocess  # ensure imported
+            from stock_predict import preprocess  # ensure imported
             df = preprocess(df)
         except Exception as e:
             print(f"{symbol}: Failed to load/preprocess data. Error: {e}")
@@ -132,7 +132,7 @@ def train_models():
             continue
         
         # --- Prepare features ---
-        from stock_RandomForest import prepare_features, impute_features, train_gradient_boosting, apply_recency_bias, predict_today, evaluate_model
+        from stock_predict import prepare_features, impute_features, train_gradient_boosting, apply_recency_bias, predict_today, evaluate_model
         X, y = prepare_features(df)
         X_imputed, imputer = impute_features(X)
         
